@@ -1,8 +1,8 @@
-# The Boss
+# 😈 The Boss
 
 Tic Tac Toe against a computer that really doesn't want you to win. Can you win or draw 5 games in a row?
 
-![The game being played](https://raw.githubusercontent.com/Ashley-Pettit/TicTacToe/master/Images/tictactoegameplay1.png)
+[![A finished round, with three red X squares in a row](Images/tictactoegameplay2.png)](https://ashley-pettit.github.io/The-Boss/)
 
 ## Play it
 
